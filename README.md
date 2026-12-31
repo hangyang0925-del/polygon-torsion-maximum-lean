@@ -20,3 +20,9 @@ lake env lean Replay.lean
 ```
 
 See the README in the archive for detailed instructions and the scope of the verification.
+
+
+## Authors
+
+- **Chen Su** — School of Mathematics, Hunan University, Changsha, Hunan, China. Email: suchen051108@gmail.com
+- **Hang Yang** — School of Mathematics, Hunan University, Changsha, Hunan, China. Email: hangyang0925@gmail.com
