@@ -4,7 +4,7 @@ Lean 4 code accompanying the paper.
 
 ## Project files
 
-Download and extract `Maximum of Torsion in Polygons_Lean.zip`. The Lean project is in the `PolygonTorsion` directory inside the archive. Its README describes the project, the correspondence with the paper, and verification instructions. The source files are currently stored in the archive and are not individually browsable on GitHub.
+Download and extract `polygon-torsion-maximum-lean.zip`. The Lean project is in the `PolygonTorsion` directory inside the archive. Its README describes the project, the correspondence with the paper, and verification instructions. The source files are currently stored in the archive and are not individually browsable on GitHub.
 
 ## Building
 
