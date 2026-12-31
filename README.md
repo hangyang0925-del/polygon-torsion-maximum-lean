@@ -1,2 +1,22 @@
-# the-maximum-of-the-torsion-function-on-polygons-of-prescribed-area
-Lean 4 code for The Maximum of the Torsion Function on Polygons of Prescribed Area.
+# The Maximum of the Torsion Function on Polygons of Prescribed Area
+
+Lean 4 code accompanying the paper.
+
+## Project files
+
+Download and extract `Maximum of Torsion in Polygons_Lean.zip`. The Lean project is in the `PolygonTorsion` directory inside the archive. Its README describes the project, the correspondence with the paper, and verification instructions. The source files are currently stored in the archive and are not individually browsable on GitHub.
+
+## Building
+
+The supplied project specifies Lean 4.19.0 and Mathlib v4.19.0. With elan and Git installed, follow the project README from the extracted `PolygonTorsion` directory:
+
+```sh
+lake update
+lake exe cache get
+lake build PolygonTorsion
+lake env lean Statements.lean
+lake env lean Audit.lean
+lake env lean Replay.lean
+```
+
+See the README in the archive for detailed instructions and the scope of the verification.
